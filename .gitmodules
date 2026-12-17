@@ -1,0 +1,3 @@
+[submodule "vendor/taste-skill"]
+	path = vendor/taste-skill
+	url = https://github.com/leonxlnx/taste-skill
